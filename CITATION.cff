@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it and the original GEO dataset GSE295048."
+title: "Transcriptomic reanalysis of acquired radioresistance in colorectal cancer cells (GSE295048)"
+authors:
+  - alias: naseyeon24-hub
+repository-code: "https://github.com/naseyeon24-hub/GSE295048_radioresistance_CRC"
+license: MIT
+date-released: 2026-12-14
