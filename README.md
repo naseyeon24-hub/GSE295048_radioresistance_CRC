@@ -41,6 +41,7 @@ results/
   figures/                       Fig1–3, FigS1 (PDF + 300-dpi PNG)
   tables/                        Table 1, Tables S1–S4, DEG summary, key numbers
 manuscript/
+  methods_journal.md, Methods_GSE295048.docx   journal-format Methods with references
   methods.md  results.md  figure_legends.md   manuscript-ready English text
 env/sessionInfo.txt              R and package versions
 ```
@@ -64,7 +65,7 @@ Runtime is about 2 minutes on a standard workstation.
 Malformed rows in the deposited matrix (n = 20) were removed; genes with FPKM ≥ 1 in all replicates of at least one
 group were retained (13,123 genes). log2(FPKM + 1) values were analysed with limma-trend (robust eBayes) using a
 four-group cell-means model; DEGs were defined as FDR < 0.05 and |log2FC| ≥ 1. Pre-ranked GSEA used fgsea with
-moderated t-statistics against MSigDB Hallmark and Reactome. Full text: [manuscript/methods.md](manuscript/methods.md).
+moderated t-statistics against MSigDB Hallmark and Reactome. Full journal-format text: [manuscript/methods_journal.md](manuscript/methods_journal.md) ([Word](manuscript/Methods_GSE295048.docx)).
 
 ## Limitations
 - Raw counts are not deposited; FPKM-based limma-trend is used instead of count-based models (DESeq2/edgeR).
